@@ -1,67 +1,46 @@
 <!doctype html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
+  <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-
+  <meta name="robots" content="noindex,follow">
+  <meta name="theme-color" content="#183c2f">
   <title>Thank You | NOLINDO GLOBAL</title>
-  <meta name="description" content="Thank you for contacting NOLINDO GLOBAL. Our team will review your inquiry.">
-  <link rel="icon" href="./favicon.png">
-
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;600;700&family=Libre+Franklin:wght@600;700&display=swap" rel="stylesheet">
-
-  <script src="https://cdn.tailwindcss.com/3.4.17"></script>
+  <meta name="description" content="Thank you for contacting NOLINDO GLOBAL. Our team will review your banana leaf supply inquiry.">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Crect width='40' height='40' rx='8' fill='%23183c2f'/%3E%3Cpath d='M9 29C11 15 22 8 32 9c-1 11-8 21-23 20Zm2-1c5-7 11-12 18-16' fill='none' stroke='%23d2a56f' stroke-width='2'/%3E%3C/svg%3E">
+  <style>
+    :root{color-scheme:light;--green:#183c2f;--green-hover:#254c3b;--paper:#fbfaf6;--ink:#1c2822;--muted:#59655f;--line:#d8d8ca;--ochre:#b5824e}
+    *{box-sizing:border-box}
+    body{min-height:100vh;margin:0;padding:24px;display:grid;place-items:center;background:var(--paper);color:var(--ink);font:16px/1.65 system-ui,-apple-system,"Segoe UI",sans-serif}
+    main{width:min(100%,620px);padding:clamp(28px,7vw,64px);border:1px solid var(--line);background:#fffdf8;text-align:center}
+    .brand{display:inline-flex;align-items:center;gap:10px;color:var(--green);font-size:.9rem;font-weight:800;letter-spacing:.08em;text-decoration:none}
+    .brand-mark{display:grid;width:38px;height:38px;place-items:center;border:1px solid var(--ochre);border-radius:50%;color:var(--ochre);font-family:Georgia,serif;font-size:1.15rem}
+    .check{display:grid;width:64px;height:64px;margin:32px auto 0;place-items:center;border-radius:50%;background:#e6efe8;color:var(--green);font-size:2rem;font-weight:700}
+    h1{margin:20px 0 12px;color:var(--green);font:600 clamp(2rem,7vw,3rem)/1.12 Georgia,"Times New Roman",serif}
+    p{margin:0 auto 16px;max-width:48ch;color:var(--muted)}
+    .actions{display:flex;flex-wrap:wrap;justify-content:center;gap:12px;margin-top:30px}
+    .button{display:inline-flex;min-height:48px;align-items:center;justify-content:center;padding:11px 20px;border:1px solid var(--green);color:var(--green);font-weight:700;text-decoration:none}
+    .button-primary{background:var(--green);color:#fff}
+    .button-primary:hover{background:var(--green-hover)}
+    .button-secondary:hover{background:#f0eee6}
+    .button:focus-visible,.email:focus-visible{outline:3px solid var(--ochre);outline-offset:3px}
+    .email{display:inline-block;margin-top:26px;color:var(--green);text-underline-offset:3px}
+    @media(max-width:420px){body{padding:16px}.actions{flex-direction:column}.button{width:100%}}
+    @media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;transition:none!important}}
+  </style>
 </head>
-
-<body class="flex min-h-screen items-center justify-center bg-[#f7f4ec] px-5 py-12 text-[#18201d]">
-  <main class="w-full max-w-xl rounded-2xl bg-[#fffdf8] p-8 text-center shadow-lg sm:p-12">
-    <img
-      src="./logo.png"
-      alt="NOLINDO GLOBAL"
-      class="mx-auto mb-8 h-14 w-auto object-contain"
-    >
-
-    <div class="mx-auto flex h-16 w-16 items-center justify-center rounded-full bg-[#e6efe8] text-3xl font-bold text-[#163d31]" aria-hidden="true">
-      ✓
+<body>
+  <main>
+    <a class="brand" href="/" aria-label="NOLINDO GLOBAL — home"><span class="brand-mark" aria-hidden="true">N</span><span>NOLINDO GLOBAL</span></a>
+    <div class="check" aria-hidden="true">✓</div>
+    <h1>Thank you for your inquiry.</h1>
+    <p role="status">Your message has been submitted. Our team will review your requirements and contact you.</p>
+    <p>If your request is urgent, you can reach our export team directly by email or WhatsApp.</p>
+    <div class="actions">
+      <a class="button button-primary" href="/">Back to home</a>
+      <a class="button button-secondary" href="https://wa.me/6282279203570" target="_blank" rel="noopener noreferrer">Contact us on WhatsApp</a>
     </div>
-
-    <h1 class="mt-6 text-3xl font-bold text-[#163d31]" style="font-family:'Libre Franklin',sans-serif">
-      Thank You!
-    </h1>
-
-    <p class="mt-4 leading-7 text-[#59655f]">
-      Your inquiry has been submitted. The NOLINDO GLOBAL team will review your requirements and contact you.
-    </p>
-
-    <p class="mt-3 text-sm text-[#59655f]">
-      If your request is urgent, contact us directly by email or WhatsApp.
-    </p>
-
-    <div class="mt-8 flex flex-col justify-center gap-3 sm:flex-row">
-      <a
-        href="./index.html"
-        class="rounded-sm bg-[#163d31] px-6 py-3 font-bold text-white hover:bg-[#245645]"
-      >
-        Back to Home
-      </a>
-
-      <a
-        href="https://wa.me/6282279203570"
-        target="_blank"
-        rel="noopener noreferrer"
-        class="rounded-sm border border-[#163d31] px-6 py-3 font-bold text-[#163d31] hover:bg-[#f0eee6]"
-      >
-        Contact on WhatsApp
-      </a>
-    </div>
-
-    <p class="mt-8 text-sm text-[#59655f]">
-      <a href="mailto:export@nolindoglobal.com" class="underline hover:text-[#a98449]">
-        export@nolindoglobal.com
-      </a>
-    </p>
+    <a class="email" href="mailto:export@nolindoglobal.com">export@nolindoglobal.com</a>
   </main>
 </body>
 </html>
